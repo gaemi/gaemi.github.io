@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReKat 개인정보 처리방침</title>
+  <meta name="description" content="ReKat은 녹음과 노트를 휴대폰에만 저장합니다. 무엇이 휴대폰에 남고 무엇이 인터넷으로 나가는지 안내합니다.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --fg: #171a1d;
+      --muted: #65707a;
+      --card: #ffffff;
+      --border: #e5e8ef;
+      --link: #2563eb;
+      --accent: #0f766e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --fg: #e7eaee;
+        --muted: #aeb6bf;
+        --card: #191d22;
+        --border: #333941;
+        --link: #8fa7ff;
+        --accent: #2dd4bf;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      line-height: 1.7;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 56px 20px 80px;
+    }
+
+    header {
+      margin-bottom: 24px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--fg);
+      text-decoration: none;
+      background: var(--card);
+      font-weight: 650;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      margin-top: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 56px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      color: var(--accent);
+      font-size: 24px;
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin: 28px 0 8px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    p,
+    li {
+      color: var(--muted);
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 22px;
+    }
+
+    a {
+      color: var(--link);
+      font-weight: 650;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 8px;
+      border-collapse: collapse;
+      color: var(--muted);
+    }
+
+    th,
+    td {
+      padding: 10px 12px 10px 0;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--fg);
+      white-space: nowrap;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 15px;
+      margin-top: 12px;
+    }
+
+    .summary {
+      color: var(--fg);
+      font-size: 18px;
+      margin-top: 20px;
+      max-width: 760px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>ReKat 개인정보 처리방침</h1>
+      <p class="meta">시행일 2027년 1월 1일 · Effective January 1, 2027</p>
+      <p class="summary">
+        ReKat은 녹음을 글로 옮기고 노트로 정리하는 안드로이드 앱입니다.
+        녹음과 노트는 휴대폰에만 저장합니다.
+      </p>
+      <nav aria-label="언어 · Languages">
+        <a href="#korean">한국어</a>
+        <a href="#english">English</a>
+      </nav>
+    </header>
+
+    <section id="korean" lang="ko">
+      <h2>한국어</h2>
+
+      <h3>휴대폰에만 있는 것</h3>
+      <ul>
+        <li>녹음, 글로 옮긴 내용, 노트, 메모, 책갈피는 ReKat의 저장 공간에만 저장합니다. 다른 앱은 볼 수 없습니다.</li>
+        <li>녹음을 글로 옮기고 목소리를 구분하는 일은 휴대폰 안에서 끝납니다.</li>
+        <li>회원 가입, 광고, 사용 기록 수집이 없습니다. 직접 보낸 메일 말고는 개발자에게 가는 정보가 없습니다.</li>
+      </ul>
+
+      <h3>인터넷으로 나가는 것</h3>
+      <ul>
+        <li>온라인 AI로 정리할 때만 글로 옮긴 대화와 ‘화자 1’ 같은 번호를 사용자가 고른 서비스(OpenAI, Claude, Gemini)에 보냅니다. 사용자가 등록한 API 키로 휴대폰에서 그 서비스에 바로 보내며, 개발자를 거치지 않습니다. 음성, 직접 붙인 이름, 내 메모는 보내지 않습니다. 보낸 내용은 그 서비스의 약관에 따라 처리됩니다.</li>
+        <li>‘정리 노트까지 만들기’를 켜고 온라인 AI를 골랐다면, 녹음을 글로 옮긴 뒤 따로 묻지 않고 보냅니다. 휴대폰 모델을 고르면 보내지 않습니다.</li>
+        <li>API 키를 등록하면 쓸 수 있는 모델을 확인하려고 그 서비스에 연결합니다.</li>
+        <li>모델을 받을 때 Hugging Face와 GitHub에 연결합니다. 이때 일반적인 웹 접속처럼 IP 주소가 전달됩니다.</li>
+        <li>‘문제나 의견 보내기’는 메일 앱을 열고 앱 버전, 휴대폰 모델, 안드로이드 버전과 음성 인식 모델 이름을 적어 둡니다. 직접 보내기 전에는 나가지 않습니다. 받은 메일은 답변하고 문제를 고치는 데만 쓰고, 지워 달라고 하면 지웁니다.</li>
+      </ul>
+
+      <h3>보호하고 지우는 방법</h3>
+      <ul>
+        <li>API 키는 안드로이드 보안 저장소의 열쇠로 암호화합니다. 백업에는 넣지 않습니다.</li>
+        <li>녹음과 노트는 직접 지울 때까지 휴대폰에 남습니다. 삭제한 녹음은 휴지통에 30일 동안 남고, 휴지통을 비우면 바로 지워집니다.</li>
+        <li>백업하거나 내보낸 파일은 암호화되지 않습니다. 저장한 곳에서 직접 지워 주세요.</li>
+        <li>앱을 삭제하면 앱 안의 모든 내용이 지워집니다.</li>
+      </ul>
+
+      <h3>사용하는 권한</h3>
+      <table>
+        <tr><th scope="row">마이크</th><td>녹음할 때만 씁니다. 녹음 중에는 알림이 계속 보입니다.</td></tr>
+        <tr><th scope="row">음악 및 오디오</th><td>통화 녹음과 음성 녹음 목록을 보여 줄 때만 씁니다. 고른 녹음만 복사하고 원본은 바꾸지 않습니다. 허용하지 않아도 파일을 직접 골라 가져올 수 있습니다.</td></tr>
+        <tr><th scope="row">알림</th><td>녹음 조작과 오래 걸리는 작업의 진행, 완료를 알려 줍니다. 꺼도 녹음할 수 있습니다.</td></tr>
+      </table>
+      <p>통화 기록과 연락처, 위치는 읽지 않습니다.</p>
+
+      <h3>녹음할 때</h3>
+      <p>다른 사람과의 대화를 녹음하거나 나눌 때는 상대의 동의와 지역의 법을 확인해 주세요.</p>
+
+      <h3>문의</h3>
+      <p>개발자 gaemi · <a href="mailto:segaji@gmail.com">segaji@gmail.com</a></p>
+    </section>
+
+    <section id="english" lang="en">
+      <h2>English</h2>
+
+      <h3>What stays on your phone</h3>
+      <ul>
+        <li>Recordings, transcripts, notes, memos and bookmarks are kept only in ReKat’s private storage. Other apps cannot read them.</li>
+        <li>Transcription and speaker separation run entirely on your phone.</li>
+        <li>There is no account, no advertising and no usage tracking. The developer receives nothing except email you choose to send.</li>
+      </ul>
+
+      <h3>What leaves your phone</h3>
+      <ul>
+        <li>Only when you summarize with an online AI, the transcript and labels such as “Speaker 1” are sent to the service you chose (OpenAI, Claude or Gemini). They go directly from your phone with your own API key and never pass through the developer. Audio, names you typed and your memos are not sent. The service handles the text under its own terms.</li>
+        <li>If you turn on automatic notes and choose an online AI, the transcript is sent after transcription without asking again. Nothing is sent if you choose a model on your phone.</li>
+        <li>When you register an API key, the app connects to that service to check which models you can use.</li>
+        <li>Model downloads connect to Hugging Face and GitHub, which receive your IP address as with any web request.</li>
+        <li>The feedback entry opens your mail app with the app version, phone model, Android version and speech model name filled in. Nothing is sent until you send it. Email is used only to reply and fix problems, and is deleted on request.</li>
+      </ul>
+
+      <h3>Protection and deletion</h3>
+      <ul>
+        <li>API keys are encrypted with a key held in the Android Keystore and are left out of backups.</li>
+        <li>Recordings and notes stay on your phone until you delete them. Deleted recordings stay in the trash for 30 days, or until you empty it.</li>
+        <li>Backups and exported files are not encrypted. Delete them where you saved them.</li>
+        <li>Uninstalling the app removes everything stored in it.</li>
+      </ul>
+
+      <h3>Permissions</h3>
+      <table>
+        <tr><th scope="row">Microphone</th><td>Used only while you record. A notification stays visible the whole time.</td></tr>
+        <tr><th scope="row">Music and audio</th><td>Used only to list call and voice recordings. Only the files you pick are copied and the originals are not changed. You can also pick files without this permission.</td></tr>
+        <tr><th scope="row">Notifications</th><td>Recording controls and the progress of long tasks. Recording works without it.</td></tr>
+      </table>
+      <p>ReKat does not read your call log, contacts or location.</p>
+
+      <h3>Recording other people</h3>
+      <p>Check for consent and your local law before you record or share a conversation.</p>
+
+      <h3>Contact</h3>
+      <p>Developer gaemi · <a href="mailto:segaji@gmail.com">segaji@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>

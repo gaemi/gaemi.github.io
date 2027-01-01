@@ -11,7 +11,7 @@ const REQUIRED_DIST_FILES = [
   '404.html',
   'rss.xml',
   '.nojekyll',
-  'apps/use-trail/privacy/index.html',
+  'apps/rekat/privacy/index.html',
 ];
 
 function resolveWritingPostsDir() {

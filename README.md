@@ -14,6 +14,6 @@ npm run mascot:prepare # 반려견 캐릭터 컷아웃·파비콘 재생성
 
 ## Public App Pages
 
-- UseTrail Privacy Policy: `https://gaemi.github.io/apps/use-trail/privacy/`
+- ReKat 개인정보 처리방침: `https://gaemi.github.io/apps/rekat/privacy/`
 
 설계 의도와 불변 규칙은 [`AGENTS.md`](./AGENTS.md)를 참고하세요.
